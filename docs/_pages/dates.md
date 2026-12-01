@@ -5,13 +5,12 @@ title: "Prochaines dates"
 ---
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-5-dates.jpg">
-        <img src="/assets/images/presse/presskit-5-dates.jpg" style="height: 60vh; width: auto;"/>
+        <img src="/assets/images/presse/presskit-5-dates.jpg"/>
     </a>
 </div>
-
-## À venir
+<br/>
 
 <div class="image-texte compact">
     <div class="image" style="background-color: #e62c17;">

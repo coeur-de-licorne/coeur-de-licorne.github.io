@@ -5,9 +5,9 @@ title: ""
 ---
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-2-spectacle.jpg">
-        <img src="/assets/images/presse/presskit-2-spectacle.jpg" style="width: 67vw; height: auto;"/>
+        <img src="/assets/images/presse/presskit-2-spectacle.jpg" class="large"/>
     </a>
 </div>
 

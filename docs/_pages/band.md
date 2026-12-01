@@ -62,17 +62,17 @@ title: "Le groupe"
   </div>
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-4-creations.jpg">
-        <img src="/assets/images/presse/presskit-4-creations.jpg"  style="width: 67vw; height: auto;"/>
+        <img src="/assets/images/presse/presskit-4-creations.jpg" />
     </a>
 </div>
 <br/>
 
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-3-presentation.jpg">
-        <img src="/assets/images/presse/presskit-3-presentation.jpg" style="width: 67vw; height: auto;"/>
+        <img src="/assets/images/presse/presskit-3-presentation.jpg" />
     </a>
 </div>

@@ -18,9 +18,9 @@ hidden: true
 </div>
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit.jpg">
-        <img src="/assets/images/presse/presskit.jpg" style="height: 65vh; width: auto;"/>
+        <img src="/assets/images/presse/presskit.jpg" />
     </a>
 </div>
 
@@ -44,30 +44,30 @@ Coeur [...] de Licorne [...] changera la face [...] du monde des sorciers
 <br/>
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-2-spectacle.jpg">
-        <img src="/assets/images/presse/presskit-2-spectacle.jpg" style="height: 65vh; width: auto;"/>
+        <img src="/assets/images/presse/presskit-2-spectacle.jpg" />
     </a>
 </div>
 <br/>
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-3-presentation.jpg">
-        <img src="/assets/images/presse/presskit-3-presentation.jpg" style="height: 65vh; width: auto;"/>
+        <img src="/assets/images/presse/presskit-3-presentation.jpg" />
     </a>
 </div>
 
 <br/>
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-4-creations.jpg">
-        <img src="/assets/images/presse/presskit-4-creations.jpg"  style="height: 65vh; width: auto;"/>
+        <img src="/assets/images/presse/presskit-4-creations.jpg"  />
     </a>
 </div>
 <br/>
 
 
-<div style="width:100%;text-align:center;">
+<div class="plaquette">
     <a href="/assets/images/presse/presskit-5-dates.jpg">
-        <img src="/assets/images/presse/presskit-5-dates.jpg" style="height: 65vh; width: auto;"/>
+        <img src="/assets/images/presse/presskit-5-dates.jpg" />
     </a>
 </div>
