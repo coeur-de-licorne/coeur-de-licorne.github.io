@@ -17,10 +17,18 @@ hidden: true
   
 </div>
 
+
+<div style="width:100%;text-align:center;">
+    <a href="/assets/images/presse/presskit.jpg">
+        <img src="/assets/images/presse/presskit.jpg" style="height: 65vh; width: auto;"/>
+    </a>
+</div>
+
 <blockquote class="quote home">
 Le frisson rock de l'année
   <span>Rock & Folk Magazine<span style="font-size: 12px;padding-left:10px;margin-top:6px">(à propos du groupe Madam)</span></span>
 </blockquote>
+
 
 <blockquote class="quote home">
 Le meilleur groupe de rock pour enfants de tous les temps
@@ -32,3 +40,34 @@ Le meilleur groupe de rock pour enfants de tous les temps
 Coeur [...] de Licorne [...] changera la face [...] du monde des sorciers
   <span>Albus Dumbledore, dans Harry Potter et la coupe de feu <span style="font-size: 12px;padding-left:10px;margin-top:6px">(pages 18, 213, 343, 745)</span></span>
 </blockquote>
+
+<br/>
+
+
+<div style="width:100%;text-align:center;">
+    <a href="/assets/images/presse/presskit-2-spectacle.jpg">
+        <img src="/assets/images/presse/presskit-2-spectacle.jpg" style="height: 65vh; width: auto;"/>
+    </a>
+</div>
+<br/>
+
+<div style="width:100%;text-align:center;">
+    <a href="/assets/images/presse/presskit-3-presentation.jpg">
+        <img src="/assets/images/presse/presskit-3-presentation.jpg" style="height: 65vh; width: auto;"/>
+    </a>
+</div>
+
+<br/>
+<div style="width:100%;text-align:center;">
+    <a href="/assets/images/presse/presskit-4-creations.jpg">
+        <img src="/assets/images/presse/presskit-4-creations.jpg"  style="height: 65vh; width: auto;"/>
+    </a>
+</div>
+<br/>
+
+
+<div style="width:100%;text-align:center;">
+    <a href="/assets/images/presse/presskit-5-dates.jpg">
+        <img src="/assets/images/presse/presskit-5-dates.jpg" style="height: 65vh; width: auto;"/>
+    </a>
+</div>

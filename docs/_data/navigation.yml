@@ -1,12 +1,12 @@
 main:
+  - title: "Le Spectacle"
+    url: /spectacle
   - title: "Le groupe"
     url: /band
   - title: "Prochaines dates"
     url: /dates
   - title: "Vidéos"
     url: /videos
-  - title: "Formules"
-    url: /formules
   - title: "Presse"
     url: /presse
   - title: "Contact"

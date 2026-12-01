@@ -4,42 +4,14 @@ permalink: /dates
 title: "Prochaines dates"
 ---
 
+
+<div style="width:100%;text-align:center;">
+    <a href="/assets/images/presse/presskit-5-dates.jpg">
+        <img src="/assets/images/presse/presskit-5-dates.jpg" style="height: 60vh; width: auto;"/>
+    </a>
+</div>
+
 ## À venir
-
-
-<div class="image-texte compact">
-    <div class="image" style="background-color: #e62c17;">
-        <a href="/assets/images/dates/hangar.png">
-            <img class="contain" src="/assets/images/dates/hangar.png" style="background-color:#a1c8ff"/>
-        </a>
-    </div>
-    <div class="texte">
-        <div>
-            <p>
-                <b>Hangar 24</b><br/>
-               <b>31 Octobre - 16h</b> <br/>
-              Maxi teuf d'hallowen déguisée avant la chasse aux bonbons !
-            </p>  
-        </div>
-    </div>
-</div>
-
-<div class="image-texte compact odd">
-    <div class="image" style="background-color: #e62c17;">
-        <a href="/assets/images/dates/aerofab.jpeg">
-            <img  src="/assets/images/dates/aerofab.jpeg"/>
-        </a>
-    </div>
-    <div class="texte">
-        <div>
-            <p>
-                <b>Tap Boum - Aerofab</b><br/>
-               <b>29 Novembre - 15h</b> <br/>
-               Un concert suivi d'un DJ Set spécial boum, on fait même péter la machine à barbe à papa ! 
-            </p>  
-        </div>
-    </div>
-</div>
 
 <div class="image-texte compact">
     <div class="image" style="background-color: #e62c17;">
@@ -52,7 +24,7 @@ title: "Prochaines dates"
             <p>
                 <b>Festilval Noëlfest (Rezé)</b><br/>
                <b>5 Décembre - 17h</b> <br/>
-               5 groupes de rock qui vont se suivre pendant ce p'tit festoche organisé par l'ALOD ! 
+               5 groupes de rock qui vont se suivre pendant ce Festival organisé par l'ALOD ! 
             </p>  
         </div>
     </div>
@@ -159,6 +131,41 @@ title: "Prochaines dates"
 
 
 ## Dates passées
+
+
+<div class="image-texte compact odd">
+    <div class="image" style="background-color: #e62c17;">
+        <a href="/assets/images/dates/hangar.png">
+            <img class="contain" src="/assets/images/dates/hangar.png" style="background-color:#a1c8ff"/>
+        </a>
+    </div>
+    <div class="texte">
+        <div>
+            <p>
+                <b>Hangar 24</b><br/>
+               <b>31 Octobre - 16h</b> <br/>
+              Maxi teuf d'hallowen déguisée avant la chasse aux bonbons ! C'était trop génial, y'avait plein de monde et en plus c'est la première fois qu'on était rejoint par Robospierre, notre tonton moitié robot moitié humaniste.
+            </p>  
+        </div>
+    </div>
+</div>
+
+<div class="image-texte compact">
+    <div class="image" style="background-color: #e62c17;">
+        <a href="/assets/images/dates/aerofab.jpeg">
+            <img  src="/assets/images/dates/aerofab.jpeg"/>
+        </a>
+    </div>
+    <div class="texte">
+        <div>
+            <p>
+                <b>Tap Boum - Aerofab</b><br/>
+               <b>29 Novembre - 15h</b> <br/>
+               Un concert suivi d'une Boum-Bulles, on fait même péter la machine à barbe à papa ! Toute l'équipe était au petit soin et la scène trop classe, on reviendra !
+            </p>  
+        </div>
+    </div>
+</div>
 
 <div class="image-texte compact odd">
     <div class="image">
