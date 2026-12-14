@@ -12,38 +12,6 @@ title: "Prochaines dates"
 </div>
 <br/>
 
-<div class="image-texte compact">
-    <div class="image" style="background-color: #e62c17;">
-        <a href="/assets/images/dates/noelfest.jpeg">
-            <img  src="/assets/images/dates/noelfest.jpeg">
-        </a>
-    </div>
-    <div class="texte">
-        <div>
-            <p>
-                <b>Festilval Noëlfest (Rezé)</b><br/>
-               <b>5 Décembre - 17h</b> <br/>
-               5 groupes de rock qui vont se suivre pendant ce Festival organisé par l'ALOD ! 
-            </p>  
-        </div>
-    </div>
-</div>
-
-<div class="image-texte compact odd">
-    <div class="image" style="background-color: #e62c17;">
-     <a href="/assets/images/dates/cambuse1.jpeg">
-        <img  src="/assets/images/dates/cambuse1.jpeg"/>
-        </a>
-    </div>
-    <div class="texte">
-        <div>
-            <p>
-                <b>Fête de Noël du Clos Taureau</b><br/>
-               <b>11 Décembre - 18h</b> <br/>
-            </p>  
-        </div>
-    </div>
-</div>
 
 <div class="image-texte compact">
     <div class="image" style="background-color: #e62c17;">
@@ -134,22 +102,40 @@ title: "Prochaines dates"
 
 <div class="image-texte compact odd">
     <div class="image" style="background-color: #e62c17;">
-        <a href="/assets/images/dates/hangar.png">
-            <img class="contain" src="/assets/images/dates/hangar.png" style="background-color:#a1c8ff"/>
+     <a href="/assets/images/dates/clostoreau.jpg">
+        <img  src="/assets/images/dates/clostoreau.jpg"/>
         </a>
     </div>
     <div class="texte">
         <div>
             <p>
-                <b>Hangar 24</b><br/>
-               <b>31 Octobre - 16h</b> <br/>
-              Maxi teuf d'hallowen déguisée avant la chasse aux bonbons ! C'était trop génial, y'avait plein de monde et en plus c'est la première fois qu'on était rejoint par Robospierre, notre tonton moitié robot moitié humaniste.
+                <b>Fête de Noël du Clos Taureau (ACOORD)</b><br/>
+               <b>11 Décembre 2026</b> <br/>
+                Ca a décoiffé c'était le feu ! Les enfants étaient survoltés, la scène a été envahie :D Une super ambiance, un mélange de générations et de classes sociales, qui a fini en giga boum/karaoké avec les ados du coin, tout ce qu'on aime. Le vivre-ensemble, tout simplement !
             </p>  
         </div>
     </div>
 </div>
 
 <div class="image-texte compact">
+    <div class="image" style="background-color: #e62c17;">
+        <a href="/assets/images/dates/noelfest2.jpg">
+            <img  src="/assets/images/dates/noelfest2.jpg">
+        </a>
+    </div>
+    <div class="texte">
+        <div>
+            <p>
+                <b>Festival Noëlfest (Rezé)</b><br/>
+               <b>5 Décembre</b> <br/>
+               5 groupes de rock se sont succédés sur scène devant 200 personnes en feu. Et on a réalisé le rêve incroyable de conclure le set avec une de nos idoles : un BOUSKIDOU déguisé en père Noël ! Quelle émotion, en sachant que les Bouskidous c'est LE groupe qui m'a donné envie de faire de la guitare et du rock quand j'avais 5 ans...
+            </p>  
+        </div>
+    </div>
+</div>
+
+
+<div class="image-texte compact odd">
     <div class="image" style="background-color: #e62c17;">
         <a href="/assets/images/dates/aerofab.jpeg">
             <img  src="/assets/images/dates/aerofab.jpeg"/>
@@ -159,12 +145,30 @@ title: "Prochaines dates"
         <div>
             <p>
                 <b>Tap Boum - Aerofab</b><br/>
-               <b>29 Novembre - 15h</b> <br/>
+               <b>29 Novembre 2026</b> <br/>
                Un concert suivi d'une Boum-Bulles, on fait même péter la machine à barbe à papa ! Toute l'équipe était au petit soin et la scène trop classe, on reviendra !
             </p>  
         </div>
     </div>
 </div>
+
+<div class="image-texte compact">
+    <div class="image" style="background-color: #e62c17;">
+        <a href="/assets/images/dates/hangar.png">
+            <img class="contain" src="/assets/images/dates/hangar.png" style="background-color:#a1c8ff"/>
+        </a>
+    </div>
+    <div class="texte">
+        <div>
+            <p>
+                <b>Hangar 24</b><br/>
+               <b>31 Octobre 2026</b> <br/>
+              Maxi teuf d'hallowen déguisée avant la chasse aux bonbons ! C'était trop génial, y'avait plein de monde et en plus c'est la première fois qu'on était rejoint par Robospierre, notre tonton moitié robot moitié humaniste.
+            </p>  
+        </div>
+    </div>
+</div>
+
 
 <div class="image-texte compact odd">
     <div class="image">
