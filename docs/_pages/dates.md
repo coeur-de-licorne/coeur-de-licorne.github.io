@@ -15,15 +15,16 @@ title: "Prochaines dates"
 
 <div class="image-texte compact">
     <div class="image" style="background-color: #e62c17;">
-        <a href="/assets/images/dates/barbichou.jpg">
-        <img src="/assets/images/dates/barbichou.jpg"   style="object-position: center -10vh;" />
+        <a href="/assets/images/dates/petit-cafe.jpeg">
+            <img class="contain" src="/assets/images/dates/petit-cafe.jpeg"/>
         </a>
     </div>
     <div class="texte">
         <div>
             <p>
-                <b>Ecole maternelle</b><br/>
-               <b>18 Décembre</b> <br/>
+                <b>Le Petit Café (Rezé)</b><br/>
+               <b>22 Janvier 2027 19h</b> <br/>
+                On y avait déjà joué en famille entre frères, le légendaire Petit Café de Rezé nous ouvre ses portes rock'n'roll licorne !
             </p>  
         </div>
     </div>
@@ -47,22 +48,6 @@ title: "Prochaines dates"
     </div>
 </div>
 
-<div class="image-texte compact">
-    <div class="image" style="background-color: #e62c17;">
-        <a href="/assets/images/dates/petit-cafe.jpeg">
-            <img class="contain" src="/assets/images/dates/petit-cafe.jpeg"/>
-        </a>
-    </div>
-    <div class="texte">
-        <div>
-            <p>
-                <b>Le Petit Café (Rezé)</b><br/>
-               <b>5 Mars 2027 19h</b> <br/>
-                On y avait déjà joué en famille entre frères, le légendaire Petit Café de Rezé nous ouvre ses portes rock'n'roll licorne !
-            </p>  
-        </div>
-    </div>
-</div>
 
 <div class="image-texte compact">
     <div class="image" style="background-color: #e62c17;">
@@ -99,6 +84,24 @@ title: "Prochaines dates"
 
 ## Dates passées
 
+
+
+<div class="image-texte compact">
+    <div class="image" style="background-color: #e62c17;">
+        <a href="/assets/images/dates/barbichou.jpg">
+        <img src="/assets/images/dates/barbichou.jpg"   style="object-position: center -10vh;" />
+        </a>
+    </div>
+    <div class="texte">
+        <div>
+            <p>
+                <b>Noël des maternelles</b><br/>
+               <b>18 Décembre</b> <br/>
+               Deux concerts de trente minutes pour que toutes les classes de maternelle nous voient ! Notre premier concert avec des petits, je ne savais pas à quoi m'attendre, et bah ça a sauté partout ils étaient dingues ! Très émouvant.
+            </p>  
+        </div>
+    </div>
+</div>
 
 <div class="image-texte compact odd">
     <div class="image" style="background-color: #e62c17;">
